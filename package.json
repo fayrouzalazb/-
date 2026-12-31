@@ -1,0 +1,12 @@
+{
+  "name": "lupuscope-research-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Research and education prototype for childhood-onset SLE literature",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
